@@ -1,6 +1,6 @@
 {
   "name": "play-js-mirror-nightly",
-  "version": "2026.10.26",
+  "version": "2026.12.7",
   "description": "A nightly mirror of jpd002/Play- JavaScript Version",
   "main": "dist/Play.js",
   "type": "module",
